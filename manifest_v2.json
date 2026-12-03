@@ -16,7 +16,7 @@
       "media/disclaimer-v4.jpg"
     ],
     "icon": "media/29583.png",
-    "cover": "media/cover-v8.jpg",
+    "cover": "media/31482.jpg",
     "author": [
       {
         "name": "bandbbs_2198485",
@@ -119,6 +119,7 @@
     }
   },
   "ext": {
+    "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "required": [
         {
