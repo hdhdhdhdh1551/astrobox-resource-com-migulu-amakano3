@@ -17,6 +17,16 @@
       "media/round-v1_1.jpg",
       "media/round-v1_4.jpg",
       "media/round-v1_8.jpg",
+      "media/real-rw6-2x2.png",
+      "media/real-cap-2x2.jpg",
+      "media/real-rw6-title.jpg",
+      "media/real-rw6-more.jpg",
+      "media/real-rw6-more2.jpg",
+      "media/real-rw6-dialogue.jpg",
+      "media/real-cap-more.jpg",
+      "media/real-cap-title.jpg",
+      "media/real-cap-dialogue.jpg",
+      "media/real-cap-classroom.jpg",
       "media/disclaimer-v4.jpg"
     ],
     "icon": "media/29583.png",
@@ -48,83 +58,83 @@
   "downloads": {
     "xmrw5xring": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-rw6.rpk",
+      "versionCode": 28
     },
     "xmrw6": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-rw6.rpk",
+      "versionCode": 28
     },
     "xmb10": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-capsule.rpk",
+      "versionCode": 28
     },
     "xmb10nfc": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-capsule.rpk",
+      "versionCode": 28
     },
     "xmb10p": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-band.rpk",
+      "versionCode": 28
     },
     "xmb11": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-capsule.rpk",
+      "versionCode": 28
     },
     "xmb11nfc": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-capsule.rpk",
+      "versionCode": 28
     },
     "xmb9": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-capsule.rpk",
+      "versionCode": 28
     },
     "xmb9p": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-band.rpk",
+      "versionCode": 28
     },
     "xmws3": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-round.rpk",
+      "versionCode": 28
     },
     "xmws4xring": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-round.rpk",
+      "versionCode": 28
     },
     "xmws441": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-round.rpk",
+      "versionCode": 28
     },
     "xmws4": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-round.rpk",
+      "versionCode": 28
     },
     "xmws541": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-round.rpk",
+      "versionCode": 28
     },
     "xmws5": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-round.rpk",
+      "versionCode": 28
     },
     "xmrw5": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code27.rpk",
-      "versionCode": 27
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-rw6.rpk",
+      "versionCode": 28
     }
   },
   "ext": {
