@@ -63,8 +63,8 @@
     },
     "xmb10p": {
       "version": "1.0.21",
-      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code29-10p.rpk",
-      "versionCode": 29
+      "file_name": "downloads/com.migulu.amakano3.release.1.0.21_code28-band.rpk",
+      "versionCode": 28
     },
     "xmb11": {
       "version": "1.0.21",
@@ -124,7 +124,7 @@
   },
   "ext": {
     "nsfw": {
-      "reason": "本作含成人内容。完整版 CG 包含裸露画面，需通过导入器插件补全；基础版不含成人图片。"
+      "reason": "本作含成人向剧情文本与性暗示内容"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
