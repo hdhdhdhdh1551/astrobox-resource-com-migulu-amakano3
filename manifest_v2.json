@@ -42,10 +42,14 @@
  ],
  "downloads": {
   "xmrw5xring": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-rw6.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-rw6.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -57,10 +61,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-rw6.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-rw6.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -72,10 +80,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-capsule.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -87,10 +99,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-capsule.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -102,10 +118,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-band.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-band.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -121,10 +141,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-capsule.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -136,10 +160,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-capsule.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -151,10 +179,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-capsule.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -166,10 +198,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-band.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-band.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -185,10 +221,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-round.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -200,10 +240,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-round.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -215,10 +259,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-round.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -230,10 +278,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-round.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -245,10 +297,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-round.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -260,10 +316,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-round.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
@@ -275,10 +335,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.40",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.40_code61-rw6.rpk",
-   "versionCode": 61,
+   "version": "1.0.41",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-rw6.rpk",
+   "versionCode": 62,
    "updatelogs": [
+    {
+     "version": "1.0.41",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.0.40",
      "content": "修复小米手环 10 Pro 点开始游戏重启；轻入口减负，导入器自动跳转恢复"
