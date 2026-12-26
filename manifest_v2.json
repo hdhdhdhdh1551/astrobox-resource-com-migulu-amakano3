@@ -42,10 +42,14 @@
  ],
  "downloads": {
   "xmrw5xring": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-rw6.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-rw6.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -61,10 +65,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-rw6.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-rw6.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -80,10 +88,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-capsule.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -99,10 +111,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-capsule.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -118,10 +134,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-band.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-band.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -141,10 +161,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-capsule.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -160,10 +184,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-capsule.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -179,10 +207,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-capsule.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-capsule.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -198,10 +230,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-band.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-band.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -221,10 +257,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-round.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -240,10 +280,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-round.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -259,10 +303,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-round.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -278,10 +326,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-round.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -297,10 +349,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-round.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -316,10 +372,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-round.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-round.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -335,10 +395,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.41",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.41_code62-rw6.rpk",
-   "versionCode": 62,
+   "version": "1.0.42",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.42_code63-rw6.rpk",
+   "versionCode": 63,
    "updatelogs": [
+    {
+     "version": "1.0.42",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.41",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
