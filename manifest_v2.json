@@ -42,10 +42,14 @@
  ],
  "downloads": {
   "xmrw5xring": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-rw6.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-rw6.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -73,10 +77,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-rw6.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-rw6.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -104,10 +112,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-capsule.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -135,10 +147,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-capsule.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -166,10 +182,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-band.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-band.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -201,10 +221,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-capsule.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -232,10 +256,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-capsule.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -263,10 +291,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-capsule.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -294,10 +326,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-band.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-band.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -329,10 +365,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-round.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -360,10 +400,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-round.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -391,10 +435,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-round.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -422,10 +470,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-round.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -453,10 +505,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-round.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -484,10 +540,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-round.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
@@ -515,10 +575,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.44",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-rw6.rpk",
-   "versionCode": 65,
+   "version": "1.0.45",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.45_code66-rw6.rpk",
+   "versionCode": 66,
    "updatelogs": [
+    {
+     "version": "1.0.45",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
     {
      "version": "1.0.44",
      "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
