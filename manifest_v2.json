@@ -42,10 +42,14 @@
  ],
  "downloads": {
   "xmrw5xring": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-rw6.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-rw6.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -69,10 +73,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-rw6.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-rw6.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -96,10 +104,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-capsule.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -123,10 +135,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-capsule.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -150,10 +166,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-band.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-band.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -181,10 +201,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-capsule.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -208,10 +232,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-capsule.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -235,10 +263,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-capsule.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-capsule.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -262,10 +294,14 @@
    ]
   },
   "xmb9p": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-band.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-band.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -293,10 +329,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-round.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -320,10 +360,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-round.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -347,10 +391,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-round.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -374,10 +422,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-round.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -401,10 +453,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-round.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -428,10 +484,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-round.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-round.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
@@ -455,10 +515,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.43",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.43_code64-rw6.rpk",
-   "versionCode": 64,
+   "version": "1.0.44",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.44_code65-rw6.rpk",
+   "versionCode": 65,
    "updatelogs": [
+    {
+     "version": "1.0.44",
+     "content": "修复导入 CG / 云存档页面报错与模式切换；更多页新增云存档入口"
+    },
     {
      "version": "1.0.43",
      "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
