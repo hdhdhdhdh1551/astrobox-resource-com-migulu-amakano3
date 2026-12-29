@@ -120,10 +120,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.46",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.46_code67-capsule.rpk",
-   "versionCode": 67,
+   "version": "1.0.48",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.48_code69-capsule.rpk",
+   "versionCode": 69,
    "updatelogs": [
+    {
+     "version": "1.0.48",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.46",
      "content": "修复上一版更新后无法打开的问题"
@@ -159,10 +163,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.46",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.46_code67-capsule.rpk",
-   "versionCode": 67,
+   "version": "1.0.48",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.48_code69-capsule.rpk",
+   "versionCode": 69,
    "updatelogs": [
+    {
+     "version": "1.0.48",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.46",
      "content": "修复上一版更新后无法打开的问题"
@@ -241,10 +249,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.46",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.46_code67-capsule.rpk",
-   "versionCode": 67,
+   "version": "1.0.48",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.48_code69-capsule.rpk",
+   "versionCode": 69,
    "updatelogs": [
+    {
+     "version": "1.0.48",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.46",
      "content": "修复上一版更新后无法打开的问题"
@@ -280,10 +292,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.46",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.46_code67-capsule.rpk",
-   "versionCode": 67,
+   "version": "1.0.48",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.48_code69-capsule.rpk",
+   "versionCode": 69,
    "updatelogs": [
+    {
+     "version": "1.0.48",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.46",
      "content": "修复上一版更新后无法打开的问题"
@@ -319,10 +335,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.46",
-   "file_name": "downloads/com.migulu.amakano3.release.1.0.46_code67-capsule.rpk",
-   "versionCode": 67,
+   "version": "1.0.48",
+   "file_name": "downloads/com.migulu.amakano3.release.1.0.48_code69-capsule.rpk",
+   "versionCode": 69,
    "updatelogs": [
+    {
+     "version": "1.0.48",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.46",
      "content": "修复上一版更新后无法打开的问题"
